@@ -48,4 +48,16 @@ ul li a {
 }
 ul li a:hover{
     color: red;
+  }
+.info{
+    margin-left: 7%;
+    color:black;
+}
+.info h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+.info span{
+    color: #3b31e1;
 }
